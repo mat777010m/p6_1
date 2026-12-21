@@ -1,0 +1,3 @@
+10001;robert;nowak;16;7 kwietnia 2000
+12345;robet;qwrtassdfg;34;sdgsdg
+54321;kamil;kowalski;45;12 kwietnia 2005
